@@ -1,5 +1,7 @@
 <p align="center"> 
 <img src="https://komarev.com/ghpvc/?username=voxtekz&color=6069a9&style=plastic&label=♡"/>
+ <p align="center"> 
+ <a href="https://fluffle.cc/smalltownboy"> main rentry</a>
 <p align="center"> 
 <img width="589" height="423" alt="ASDADSASDASDASDASD" src="https://github.com/user-attachments/assets/59591248-a212-42e1-8721-8ade34281297" />
 <p align="center"> 
